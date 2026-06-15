@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="agrinho, agro sustentavel, agricultura consciente">
+    <title>Agro Sustentável - Futuro Consciente</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-logo">
+            <i class="fa-solid fa-leaf text-icon-main"></i>
+            <h1>Agro Sustentável</h1>
+        </div>
+        <p>Inovação, consciência e preservação no campo</p>
+    </header>
+
+    <nav>
+        <a href="#dicas">Dicas de Preservação</a>
+        <a href="#calculadora">Calculadora de Água</a>
+        <a href="#mitos-verdades">Mitos vs Verdades</a>
+        <a href="#quiz">Quiz Sustentável</a>
+    </nav>
+
+    <main>
+        <section id="dicas">
+            <h2>Dicas para uma Agricultura Consciente</h2>
+            <p>Clique nos cartões abaixo para descobrir práticas que protegem o meio ambiente e aumentam a produtividade.</p>
+            
+            <div class="cards-container">
+                <div class="card" onclick="mostrarDetalhes('rotacao')">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-arrows-spin"></i>
+                    </div>
+                    <h3>Rotação de Culturas</h3>
+                    <p class="resumo">Alternar espécies de plantas na mesma área.</p>
+                    <p id="rotacao" class="detalhe escondido">Ajuda a manter os nutrientes do solo, quebra o ciclo de pragas e evita a exaustão da terra sem a necessidade de excesso de fertilizantes químicos.</p>
+                </div>
+
+                <div class="card" onclick="mostrarDetalhes('gotejamento')">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-droplet"></i>
+                    </div>
+                    <h3>Irrigação por Gotejamento</h3>
+                    <p class="resumo">Água direto na raiz da planta.</p>
+                    <p id="gotejamento" class="detalhe escondido">Reduz o desperdício de água em até 60% comparado aos métodos tradicionais, aplicando a quantidade exata que a planta precisa.</p>
+                </div>
+
+                <div class="card" onclick="mostrarDetalhes('compostagem')">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-seedling"></i>
+                    </div>
+                    <h3>Adubação Orgânica</h3>
+                    <p class="resumo">Uso de restos orgânicos e compostagem.</p>
+                    <p id="compostagem" class="detalhe escondido">Nutre o solo de forma natural, melhora a retenção de água e reaproveita resíduos que seriam descartados incorretamente.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="calculadora">
+            <h2>Simulador de Economia de Água</h2>
+            <p>Descubra quantos litros de água você pode economizar por mês adotando a irrigação inteligente em uma pequena horta!</p>
+            <div class="calc-box">
+                <label for="tamanho">Tamanho da horta (em metros quadrados):</label>
+                <input type="number" id="tamanho" min="1" placeholder="Ex: 10">
+                <button onclick="calcularEconomia()">Calcular Economia</button>
+                <div id="resultado-calc"></div>
+            </div>
+        </section>
+
+        <section id="mitos-verdades">
+            <h2>Mitos e Verdades no Campo</h2>
+            <p>Clique nos botões para descobrir o que realmente beneficia o meio ambiente.</p>
+            
+            <div class="fato-box">
+                <div class="fato-item">
+                    <h3>A agricultura sustentável produz menos alimentos?</h3>
+                    <button onclick="revelarFato('fato1')">Ver Resposta</button>
+                    <p id="fato1" class="detalhe escondido"><strong>Mito.</strong> Tecnologias como a agricultura de precisão, rotação de culturas e biofertilizantes mantêm o solo produtivo por muito mais tempo, garantindo alta produtividade a longo prazo.</p>
+                </div>
+
+                <div class="fato-item">
+                    <h3>Preservar florestas nativas ajuda a plantação?</h3>
+                    <button onclick="revelarFato('fato2')">Ver Resposta</button>
+                    <p id="fato2" class="detalhe escondido"><strong>Verdade.</strong> As matas abrigam polinizadores naturais (como abelhas) e inimigos naturais de pragas, reduzindo a necessidade de defensivos químicos.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="quiz">
+            <h2>Quiz: Você é um Protetor do Solo?</h2>
+            <p>Responda à pergunta abaixo para testar seus conhecimentos.</p>
+            
+            <div class="quiz-box">
+                <p class="pergunta">Qual das seguintes práticas evita diretamente a erosão do solo provocada pela chuva?</p>
+                <div class="opcoes-quiz">
+                    <button onclick="verificarQuiz(false, this)">Uso excessivo de tratores</button>
+                    <button onclick="verificarQuiz(true, this)">Plantio em curvas de nível</button>
+                    <button onclick="verificarQuiz(false, this)">Queima dos restos de colheita</button>
+                </div>
+                <div id="resultado-quiz"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Agro Sustentável. Projeto Desenvolvido para o Concurso Agrinho.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
